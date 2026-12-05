@@ -1,5 +1,5 @@
 # DNS Block List - Domain names only
-# Generated on: 2026-12-04T02:37:55.796511
+# Generated on: 2026-12-05T09:55:04.759750
 # Total domains: 167804
 
 0.0.0.0.creative.hpyrdr.com
