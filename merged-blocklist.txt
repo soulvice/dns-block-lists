@@ -1,5 +1,5 @@
 # DNS Block List - Merged from multiple sources
-# Generated on: 2026-12-05T09:55:04.730851
+# Generated on: 2026-12-07T10:40:21.706039
 # Total domains: 167804
 #
 # Sources merged:
